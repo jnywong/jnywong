@@ -15,9 +15,9 @@
 ## Recent Activity 
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#23](https://github.com/2i2c-org/k8s-autoscaler-plugins/pull/23) in [2i2c-org/k8s-autoscaler-plugins](https://github.com/2i2c-org/k8s-autoscaler-plugins)
-2. 💪 Opened PR [#23](https://github.com/2i2c-org/k8s-autoscaler-plugins/pull/23) in [2i2c-org/k8s-autoscaler-plugins](https://github.com/2i2c-org/k8s-autoscaler-plugins)
-3. 🎉 Merged PR [#22](https://github.com/2i2c-org/k8s-autoscaler-plugins/pull/22) in [2i2c-org/k8s-autoscaler-plugins](https://github.com/2i2c-org/k8s-autoscaler-plugins)
-4. ℹ️ Assigned issue [#9573](https://github.com/2i2c-org/infrastructure/issues/9573) in [2i2c-org/infrastructure](https://github.com/2i2c-org/infrastructure)
-5. ❗ Opened issue [#9573](https://github.com/2i2c-org/infrastructure/issues/9573) in [2i2c-org/infrastructure](https://github.com/2i2c-org/infrastructure)
+1. 🗣 Commented on [#9540](https://github.com/2i2c-org/infrastructure/issues/9540#issuecomment-7273108580) in [2i2c-org/infrastructure](https://github.com/2i2c-org/infrastructure)
+2. 🎉 Merged PR [#23](https://github.com/2i2c-org/k8s-autoscaler-plugins/pull/23) in [2i2c-org/k8s-autoscaler-plugins](https://github.com/2i2c-org/k8s-autoscaler-plugins)
+3. 💪 Opened PR [#23](https://github.com/2i2c-org/k8s-autoscaler-plugins/pull/23) in [2i2c-org/k8s-autoscaler-plugins](https://github.com/2i2c-org/k8s-autoscaler-plugins)
+4. 🎉 Merged PR [#22](https://github.com/2i2c-org/k8s-autoscaler-plugins/pull/22) in [2i2c-org/k8s-autoscaler-plugins](https://github.com/2i2c-org/k8s-autoscaler-plugins)
+5. ℹ️ Assigned issue [#9573](https://github.com/2i2c-org/infrastructure/issues/9573) in [2i2c-org/infrastructure](https://github.com/2i2c-org/infrastructure)
 <!--END_SECTION:activity-->
