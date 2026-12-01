@@ -15,9 +15,9 @@
 ## Recent Activity 
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#9579](https://github.com/2i2c-org/infrastructure/pull/9579) in [2i2c-org/infrastructure](https://github.com/2i2c-org/infrastructure)
-2. 🎉 Merged PR [#9572](https://github.com/2i2c-org/infrastructure/pull/9572) in [2i2c-org/infrastructure](https://github.com/2i2c-org/infrastructure)
-3. 🗣 Commented on [#9540](https://github.com/2i2c-org/infrastructure/issues/9540#issuecomment-7273108580) in [2i2c-org/infrastructure](https://github.com/2i2c-org/infrastructure)
-4. 🎉 Merged PR [#23](https://github.com/2i2c-org/k8s-autoscaler-plugins/pull/23) in [2i2c-org/k8s-autoscaler-plugins](https://github.com/2i2c-org/k8s-autoscaler-plugins)
-5. 💪 Opened PR [#23](https://github.com/2i2c-org/k8s-autoscaler-plugins/pull/23) in [2i2c-org/k8s-autoscaler-plugins](https://github.com/2i2c-org/k8s-autoscaler-plugins)
+1. 🗣 Commented on [#9555](https://github.com/2i2c-org/infrastructure/issues/9555#issuecomment-7309194311) in [2i2c-org/infrastructure](https://github.com/2i2c-org/infrastructure)
+2. 🔒 Closed issue [#9555](https://github.com/2i2c-org/infrastructure/issues/9555) in [2i2c-org/infrastructure](https://github.com/2i2c-org/infrastructure)
+3. 🔒 Closed issue [#9540](https://github.com/2i2c-org/infrastructure/issues/9540) in [2i2c-org/infrastructure](https://github.com/2i2c-org/infrastructure)
+4. 🎉 Merged PR [#9579](https://github.com/2i2c-org/infrastructure/pull/9579) in [2i2c-org/infrastructure](https://github.com/2i2c-org/infrastructure)
+5. ❌ Closed PR [#9585](https://github.com/2i2c-org/infrastructure/pull/9585) in [2i2c-org/infrastructure](https://github.com/2i2c-org/infrastructure)
 <!--END_SECTION:activity-->
