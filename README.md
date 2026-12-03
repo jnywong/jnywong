@@ -15,9 +15,9 @@
 ## Recent Activity 
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#9555](https://github.com/2i2c-org/infrastructure/issues/9555#issuecomment-7309194311) in [2i2c-org/infrastructure](https://github.com/2i2c-org/infrastructure)
-2. 🔒 Closed issue [#9555](https://github.com/2i2c-org/infrastructure/issues/9555) in [2i2c-org/infrastructure](https://github.com/2i2c-org/infrastructure)
-3. 🔒 Closed issue [#9540](https://github.com/2i2c-org/infrastructure/issues/9540) in [2i2c-org/infrastructure](https://github.com/2i2c-org/infrastructure)
-4. 🎉 Merged PR [#9579](https://github.com/2i2c-org/infrastructure/pull/9579) in [2i2c-org/infrastructure](https://github.com/2i2c-org/infrastructure)
-5. ❌ Closed PR [#9585](https://github.com/2i2c-org/infrastructure/pull/9585) in [2i2c-org/infrastructure](https://github.com/2i2c-org/infrastructure)
+1. 🎉 Merged PR [#9602](https://github.com/2i2c-org/infrastructure/pull/9602) in [2i2c-org/infrastructure](https://github.com/2i2c-org/infrastructure)
+2. 💪 Opened PR [#9602](https://github.com/2i2c-org/infrastructure/pull/9602) in [2i2c-org/infrastructure](https://github.com/2i2c-org/infrastructure)
+3. 🔒 Closed issue [#9599](https://github.com/2i2c-org/infrastructure/issues/9599) in [2i2c-org/infrastructure](https://github.com/2i2c-org/infrastructure)
+4. ℹ️ Assigned issue [#9599](https://github.com/2i2c-org/infrastructure/issues/9599) in [2i2c-org/infrastructure](https://github.com/2i2c-org/infrastructure)
+5. ℹ️ Assigned issue [#9589](https://github.com/2i2c-org/infrastructure/issues/9589) in [2i2c-org/infrastructure](https://github.com/2i2c-org/infrastructure)
 <!--END_SECTION:activity-->
