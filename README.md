@@ -15,9 +15,9 @@
 ## Recent Activity 
 
 <!--START_SECTION:activity-->
-1. 🔒 Closed issue [#9573](https://github.com/2i2c-org/infrastructure/issues/9573) in [2i2c-org/infrastructure](https://github.com/2i2c-org/infrastructure)
-2. 🗣 Commented on [#9573](https://github.com/2i2c-org/infrastructure/issues/9573#issuecomment-7590147375) in [2i2c-org/infrastructure](https://github.com/2i2c-org/infrastructure)
-3. ℹ️ Assigned issue [#9621](https://github.com/2i2c-org/infrastructure/issues/9621) in [2i2c-org/infrastructure](https://github.com/2i2c-org/infrastructure)
-4. ❗ Opened issue [#9621](https://github.com/2i2c-org/infrastructure/issues/9621) in [2i2c-org/infrastructure](https://github.com/2i2c-org/infrastructure)
-5. 🔒 Closed issue [#9446](https://github.com/2i2c-org/infrastructure/issues/9446) in [2i2c-org/infrastructure](https://github.com/2i2c-org/infrastructure)
+1. 🗣 Commented on [#9556](https://github.com/2i2c-org/infrastructure/issues/9556#issuecomment-7629224603) in [2i2c-org/infrastructure](https://github.com/2i2c-org/infrastructure)
+2. 💪 Opened PR [#5632](https://github.com/jupyterhub/jupyterhub/pull/5632) in [jupyterhub/jupyterhub](https://github.com/jupyterhub/jupyterhub)
+3. ℹ️ Assigned issue [#9559](https://github.com/2i2c-org/infrastructure/issues/9559) in [2i2c-org/infrastructure](https://github.com/2i2c-org/infrastructure)
+4. ℹ️ Assigned issue [#9559](https://github.com/2i2c-org/infrastructure/issues/9559) in [2i2c-org/infrastructure](https://github.com/2i2c-org/infrastructure)
+5. 🔒 Closed issue [#9573](https://github.com/2i2c-org/infrastructure/issues/9573) in [2i2c-org/infrastructure](https://github.com/2i2c-org/infrastructure)
 <!--END_SECTION:activity-->
