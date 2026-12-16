@@ -15,9 +15,9 @@
 ## Recent Activity 
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#9642](https://github.com/2i2c-org/infrastructure/pull/9642) in [2i2c-org/infrastructure](https://github.com/2i2c-org/infrastructure)
-2. 🗣 Commented on [#9631](https://github.com/2i2c-org/infrastructure/issues/9631#issuecomment-7769123878) in [2i2c-org/infrastructure](https://github.com/2i2c-org/infrastructure)
-3. ℹ️ Assigned issue [#9631](https://github.com/2i2c-org/infrastructure/issues/9631) in [2i2c-org/infrastructure](https://github.com/2i2c-org/infrastructure)
-4. 🗣 Commented on [#9616](https://github.com/2i2c-org/infrastructure/issues/9616#issuecomment-7741768696) in [2i2c-org/infrastructure](https://github.com/2i2c-org/infrastructure)
-5. 🗣 Commented on [#5636](https://github.com/jupyterhub/jupyterhub/pull/5636#issuecomment-7740199874) in [jupyterhub/jupyterhub](https://github.com/jupyterhub/jupyterhub)
+1. 🗣 Commented on [#5639](https://github.com/jupyterhub/jupyterhub/pull/5639#issuecomment-7782332929) in [jupyterhub/jupyterhub](https://github.com/jupyterhub/jupyterhub)
+2. 💪 Opened PR [#5640](https://github.com/jupyterhub/jupyterhub/pull/5640) in [jupyterhub/jupyterhub](https://github.com/jupyterhub/jupyterhub)
+3. 🗣 Commented on [#5639](https://github.com/jupyterhub/jupyterhub/pull/5639#issuecomment-7780768835) in [jupyterhub/jupyterhub](https://github.com/jupyterhub/jupyterhub)
+4. 💪 Opened PR [#5638](https://github.com/jupyterhub/jupyterhub/pull/5638) in [jupyterhub/jupyterhub](https://github.com/jupyterhub/jupyterhub)
+5. 🗣 Commented on [#5632](https://github.com/jupyterhub/jupyterhub/pull/5632#issuecomment-7777292996) in [jupyterhub/jupyterhub](https://github.com/jupyterhub/jupyterhub)
 <!--END_SECTION:activity-->
