@@ -16,7 +16,7 @@
 
 <!--START_SECTION:activity-->
 1. 🔒 Closed issue [#9645](https://github.com/2i2c-org/infrastructure/issues/9645) in [2i2c-org/infrastructure](https://github.com/2i2c-org/infrastructure)
-2. 🗣 Commented on [#105](https://github.com/NASA-IMPACT/science-support/issues/105#issuecomment-7809676904) in [NASA-IMPACT/science-support](https://github.com/NASA-IMPACT/science-support)
+2. 🗣 Commented on [#105](https://github.com/team-odsi/science-support/issues/105#issuecomment-7809676904) in [team-odsi/science-support](https://github.com/team-odsi/science-support)
 3. ℹ️ Labeled issue [#9646](https://github.com/2i2c-org/infrastructure/issues/9646) in [2i2c-org/infrastructure](https://github.com/2i2c-org/infrastructure)
 4. ❗ Opened issue [#9646](https://github.com/2i2c-org/infrastructure/issues/9646) in [2i2c-org/infrastructure](https://github.com/2i2c-org/infrastructure)
 5. ℹ️ Assigned issue [#9646](https://github.com/2i2c-org/infrastructure/issues/9646) in [2i2c-org/infrastructure](https://github.com/2i2c-org/infrastructure)
