@@ -15,9 +15,9 @@
 ## Recent Activity 
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#105](https://github.com/NASA-IMPACT/science-support/issues/105#issuecomment-7809676904) in [NASA-IMPACT/science-support](https://github.com/NASA-IMPACT/science-support)
-2. ℹ️ Labeled issue [#9646](https://github.com/2i2c-org/infrastructure/issues/9646) in [2i2c-org/infrastructure](https://github.com/2i2c-org/infrastructure)
-3. ❗ Opened issue [#9646](https://github.com/2i2c-org/infrastructure/issues/9646) in [2i2c-org/infrastructure](https://github.com/2i2c-org/infrastructure)
-4. ℹ️ Assigned issue [#9646](https://github.com/2i2c-org/infrastructure/issues/9646) in [2i2c-org/infrastructure](https://github.com/2i2c-org/infrastructure)
+1. 🔒 Closed issue [#9645](https://github.com/2i2c-org/infrastructure/issues/9645) in [2i2c-org/infrastructure](https://github.com/2i2c-org/infrastructure)
+2. 🗣 Commented on [#105](https://github.com/NASA-IMPACT/science-support/issues/105#issuecomment-7809676904) in [NASA-IMPACT/science-support](https://github.com/NASA-IMPACT/science-support)
+3. ℹ️ Labeled issue [#9646](https://github.com/2i2c-org/infrastructure/issues/9646) in [2i2c-org/infrastructure](https://github.com/2i2c-org/infrastructure)
+4. ❗ Opened issue [#9646](https://github.com/2i2c-org/infrastructure/issues/9646) in [2i2c-org/infrastructure](https://github.com/2i2c-org/infrastructure)
 5. ℹ️ Assigned issue [#9646](https://github.com/2i2c-org/infrastructure/issues/9646) in [2i2c-org/infrastructure](https://github.com/2i2c-org/infrastructure)
 <!--END_SECTION:activity-->
